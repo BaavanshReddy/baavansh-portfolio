@@ -331,10 +331,10 @@ export default function Hero() {
             View projects
           </a>
           <a
-            href={profile.resumeUrl}
+            href="/forward-deployed"
             className="inline-flex items-center rounded-sm px-4 py-3.5 font-mono text-sm uppercase tracking-wide text-muted underline underline-offset-4 transition-colors hover:text-lime"
           >
-            R&eacute;sum&eacute; &darr;
+            Applied AI and Delivery
           </a>
           <button
             type="button"

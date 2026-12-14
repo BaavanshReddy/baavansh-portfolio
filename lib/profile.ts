@@ -1,18 +1,6 @@
 // ============================================================================
-//  SINGLE SOURCE OF TRUTH
-//  Everything the site renders AND everything the chat knows comes from here.
-//  Voice: first person ("I / me / my"). The chat answers in first person too.
-//
-//  POSITIONING: This portfolio targets FIVE role families:
-//    1. Backend Engineer — REST APIs, pipelines, auth, databases, system design
-//    2. AI/ML Engineer — retrieval, embeddings, RAG, neural nets, LLM eval
-//    3. Python Developer — automation, scripting, data processing, libraries
-//    4. IoT / Connected Systems — device telemetry, IoT platforms, C/C++ systems
-//    5. IT / Systems — troubleshooting, infrastructure, security, AWS, auth
-//  The knowledge base is written so the chat can intelligently surface the
-//  right experience for whichever role a recruiter is asking about.
-//
-//  Last synced with résumé: August 2026 (2-page version).
+//  PROFILE CONTENT
+//  The site and live chat share this profile. Offline chat uses knowledge.ts.
 // ============================================================================
 
 export interface ProfileLink {
@@ -69,10 +57,9 @@ export const profile = {
   shortName: "Baavansh",
   initials: "BG",
   headline: "Backend & AI Systems Engineer",
-  tagline:
-    "Four years of engineering across REST APIs and IoT platforms, and now LLM and ML integration.",
+  tagline: "I build backend APIs, retrieval tools, and connected systems.",
   status:
-    "Backend & AI Systems Engineer at TAIRC · open to backend, AI/ML, Python, and IoT/connected-systems roles",
+    "Open to forward deployed engineering, backend, AI/ML, Python, IoT, and systems roles",
   location: "New Brunswick, NJ",
   university: "Rutgers University",
   major: "Computer Science",
@@ -81,10 +68,9 @@ export const profile = {
   github: "https://github.com/BaavanshReddy",
   linkedin: "https://www.linkedin.com/in/baavansh-reddy-gundlapalli",
   pypi: "https://pypi.org/project/agentmemry/",
-  resumeUrl: "/resume.pdf",
-  availability: "Open to 2026 roles",
+  availability: "Open to engineering roles",
   summary:
-    "I'm a backend and AI systems engineer with four years of engineering experience across REST APIs and IoT platforms, and now LLM and ML integration in backend services. My core stack is Python, Java, and C, and my work ranges from authentication systems and data pipelines to compilers, CPU simulators, and operating systems. I'm a Computer Science graduate from Rutgers University (Magna Cum Laude, 3.76 GPA), currently a Backend & AI Systems Engineer at The AI Research Center (TAIRC). I'm the author of AgentMemry, an open-source memory library for AI agents published on PyPI, and co-author of a retrieval evaluation study benchmarking BM25 against RAG. As personal projects I've also built and measured ML systems end to end: an MLOps deployment lab, a Responsible AI evaluation system, and a neural network training benchmark. This site hosts an AI assistant you can chat with about any of it.",
+    "I'm a backend and AI systems engineer and a Rutgers Computer Science graduate (Magna Cum Laude, 3.76 GPA). My work spans TypeScript APIs and PostgreSQL access controls at TAIRC, stakeholder presentations and live API integration at LIVELY, and device telemetry at KAVACH. I published AgentMemry on PyPI and co-authored a BM25 and RAG evaluation study. My projects include a Python healthcare data API, local ML deployment and monitoring, and systems work in compilers, RISC-V, and filesystems.",
 };
 
 // ----------------------------------------------------------------------------
@@ -104,9 +90,9 @@ export const heroStats: { label: string; value: string }[] = [
 
 export const edges: Edge[] = [
   {
-    title: "Four years, already shipping",
+    title: "Engineering experience since 2022",
     detail:
-      "I've been doing engineering work since 2022: Java and Spring Boot business systems, two years on an IoT security platform at KAVACH, backend externships, and now production backend and AI services at TAIRC. Not a résumé of coursework.",
+      "I've built Java and Spring Boot business systems, spent two years on an IoT security platform at KAVACH, completed two engineering externships, and developed TypeScript APIs and PostgreSQL access controls at TAIRC.",
   },
   {
     title: "Published open source",
@@ -114,9 +100,9 @@ export const edges: Edge[] = [
       "AgentMemry is my memory library for AI agents: ~500 lines, a 15-test pytest suite, local-first, and published on PyPI where anyone can pip install it.",
   },
   {
-    title: "Owns problems end-to-end",
+    title: "Stakeholder communication and delivery",
     detail:
-      "I don't hand problems up. I show up with the read, two or three options, and the plan to ship, and then I ship it.",
+      "As a LIVELY extern, I spoke directly with nontechnical stakeholders, presented our project work, and connected the event-search interface to the team's live FastAPI and Supabase backend.",
   },
   {
     title: "Rare systems depth",
@@ -171,13 +157,35 @@ export const projects: Project[] = [
     flagship: true,
   },
   {
+    id: "healthresearch-omop-lab",
+    name: "HealthResearch OMOP Lab",
+    tag: "Backend / Data Integration",
+    blurb:
+      "A Dockerized Python and FastAPI service for loading synthetic health records, searching notes, and exposing FHIR-style resources.",
+    description:
+      "I built a personal healthcare data integration lab with FastAPI and PostgreSQL. It loads synthetic records into an OMOP-inspired relational schema, exposes five FHIR-style resource types, and searches notes with BM25 and TF-IDF reranking. Docker Compose runs the stack, and GitHub Actions runs pytest.",
+    tech: ["Python", "FastAPI", "PostgreSQL", "Docker Compose", "pytest"],
+    highlights: [
+      "Synthetic health-record ingestion and data quality checks",
+      "FastAPI routes for five FHIR-style resource types",
+      "Clinical note search with BM25 and TF-IDF reranking",
+      "Automated tests in GitHub Actions",
+    ],
+    links: [
+      {
+        label: "Source",
+        href: "https://github.com/BaavanshReddy/healthresearch-omop-lab",
+      },
+    ],
+  },
+  {
     id: "portfolio",
     name: "Chat-with-Baavansh Portfolio",
     tag: "AI / Full-stack",
     blurb:
       "The site you're on: a Next.js portfolio with an embedded assistant that answers from a structured knowledge base.",
     description:
-      "This site itself is a project. I paired a Next.js front end with an assistant grounded in one structured knowledge base. With an API key configured, a server route sends the whole knowledge base to Claude as context and screens the reply against claim guardrails; otherwise, or if the API fails, a keyword-retrieval engine ranks knowledge chunks in the browser and answers with their sources. Nothing was fine-tuned or trained. Recruiters don't just read my résumé; they can question it.",
+      "I paired a Next.js front end with an assistant that answers questions about my projects and experience. With an API key configured, a server route sends the knowledge base to Claude and checks the reply for unsupported claims. If the live engine is unavailable, a keyword-retrieval engine ranks knowledge chunks in the browser and returns answers with their sources.",
     tech: ["Next.js", "TypeScript", "Claude API", "Retrieval", "Tailwind CSS"],
     highlights: [
       "Answers grounded in a structured knowledge base",
@@ -341,15 +349,14 @@ export const experience: ExperienceItem[] = [
     id: "tairc",
     role: "Backend & AI Systems Engineer",
     org: "TAIRC (The AI Research Center)",
-    period: "June 2026 – Present",
-    current: true,
+    period: "Jun 2026 – Nov 2026",
     summary:
-      "Building Python backend services, REST APIs, and the LLM/ML layer on top of them.",
+      "Built versioned TypeScript APIs, tenant access controls, and source intake for an AI platform.",
     points: [
-      "Build and maintain Python backend services and REST APIs, designing relational schemas and data-access layers that support AI-enabled research and production applications.",
-      "Integrate LLM and machine-learning components into backend services, covering model invocation, prompt orchestration, retrieval, and output evaluation.",
-      "Convert research prototypes into deployable, tested endpoints, owning features from requirements analysis through API design, implementation, testing, and deployment.",
-      "Work with research and engineering staff to translate technical requirements into production systems, applying software engineering fundamentals across the full development lifecycle.",
+      "Built versioned REST APIs for organizations and projects in TypeScript and generated a Next.js client from OpenAPI.",
+      "Used idempotency keys and atomic PostgreSQL writes to prevent duplicate records on retries.",
+      "Implemented tenant isolation and immediate access revocation with PostgreSQL row-level security. Verified access rules with 113 Vitest tests.",
+      "Built a source intake service that classifies prompts, documents, URLs, and images, records provenance, and treats embedded instructions as data. Verified it with 143 TypeScript tests.",
     ],
   },
   {
@@ -357,10 +364,11 @@ export const experience: ExperienceItem[] = [
     role: "Full-Stack Engineering Extern",
     org: "LIVELY (Jillcyn Enterprises, LLC), Rutgers MBS Externship Exchange",
     period: "Jan 2026 – May 2026",
-    summary: "Co-built LIVEY, a full-stack event-discovery platform.",
+    summary:
+      "Presented project work to stakeholders and integrated live event search in LIVEY.",
     points: [
-      "Co-built LIVEY, a full-stack event-discovery platform, developing React search and filtering components and engineering REST API routes across the front and back end.",
-      "Integrated Supabase (PostgreSQL) for real-time data storage, user authentication, and event management across the platform.",
+      "Spoke directly with nontechnical stakeholders and presented project work as part of a five-person team.",
+      "Connected Next.js search and filters to the team's live FastAPI and Supabase backend, replacing mock data with live event results.",
     ],
   },
   {
@@ -548,6 +556,7 @@ export const skills: SkillGroup[] = [
 // ----------------------------------------------------------------------------
 
 export const suggestedQuestions: string[] = [
+  "How do you fit a Forward Deployed Engineer role?",
   "What ML systems have you built?",
   "Have you trained models on GPUs?",
   "What is AgentMemry?",

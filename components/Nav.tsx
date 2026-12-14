@@ -186,13 +186,15 @@ export default function Nav() {
             />
           ))}
           <m.a
-            href={profile.resumeUrl}
-            className="glass ml-2 px-4 py-2 font-mono text-xs uppercase tracking-wider text-paper transition-all hover:border-lime/50 hover:text-lime hover:shadow-[0_0_15px_-3px_rgba(204,255,0,0.15)]"
+            href="/forward-deployed"
+            aria-label="Applied AI and Delivery"
+            aria-current={pathname === "/forward-deployed" ? "page" : undefined}
+            className="glass ml-1 whitespace-nowrap px-3 lg:ml-2 lg:px-4 py-2 font-mono text-xs uppercase tracking-wider text-paper transition-all hover:border-lime/50 hover:text-lime hover:shadow-[0_0_15px_-3px_rgba(204,255,0,0.15)]"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
             transition={{ type: "spring", stiffness: 400, damping: 17 }}
           >
-            R&eacute;sum&eacute;
+            Delivery
           </m.a>
         </nav>
 
@@ -237,12 +239,15 @@ export default function Nav() {
               </m.a>
             ))}
             <m.a
-              href={profile.resumeUrl}
+              href="/forward-deployed"
+              aria-current={
+                pathname === "/forward-deployed" ? "page" : undefined
+              }
               onClick={closeMobile}
               className="mt-1 block py-2.5 font-mono text-sm uppercase tracking-wider text-lime"
               variants={mobileItemVariants}
             >
-              R&eacute;sum&eacute; &darr;
+              Applied AI and Delivery
             </m.a>
           </m.nav>
         )}

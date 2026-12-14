@@ -1,9 +1,4 @@
-import { createHash } from "node:crypto";
 import { expect, test } from "@playwright/test";
-
-// SHA-256 of the final audited resume (Baavansh_Gundlapalli_Resume.pdf, Sep 2026).
-const RESUME_SHA256 =
-  "62db04d1ebaa6b4598c908553afd53b54320ea4738fdd9abdfc42356c7f3dd66";
 
 const REQUIRED_LINKS = [
   "https://github.com/BaavanshReddy",
@@ -34,6 +29,7 @@ test("all existing contact, profile, and project links are still present", async
 
 for (const path of [
   "/",
+  "/forward-deployed",
   "/projects/mlops-deployment-lab",
   "/projects/responsible-ai-evaluation",
   "/projects/neural-network-training-benchmark",
@@ -60,22 +56,45 @@ for (const path of [
   });
 }
 
-test("résumé download serves the final audited résumé", async ({
+test("portfolio does not link to or serve the old résumé", async ({
   page,
   request,
 }) => {
   await page.goto("/");
-  const hrefs = await page.$$eval("a", (as) =>
-    as
-      .filter((a) => /r.sum/i.test(a.textContent ?? ""))
-      .map((a) => a.getAttribute("href")),
-  );
-  expect(hrefs.length).toBeGreaterThanOrEqual(3);
-  for (const h of hrefs) expect(h).toBe("/resume.pdf");
+  await expect(page.locator('a[href="/resume.pdf"]')).toHaveCount(0);
   const res = await request.get("/resume.pdf");
-  expect(res.status()).toBe(200);
-  expect(res.headers()["content-type"]).toContain("application/pdf");
-  const body = await res.body();
-  expect(body.subarray(0, 4).toString()).toBe("%PDF");
-  expect(createHash("sha256").update(body).digest("hex")).toBe(RESUME_SHA256);
+  expect(res.status()).toBe(404);
+});
+
+test("the role page links verified work and retains general portfolio navigation", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .getByRole("link", { name: "Applied AI and Delivery" })
+    .last()
+    .click();
+  await expect(page).toHaveURL(/forward-deployed$/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "Forward Deployed Engineering",
+  );
+  await expect(
+    page.getByText(/spoke directly with nontechnical stakeholders/),
+  ).toBeVisible();
+  for (const name of [
+    "Document Review Lab",
+    "AgentMemry",
+    "LLM FactCheck",
+    "HealthResearch OMOP Lab",
+    "MLOps Deployment Lab",
+  ]) {
+    await expect(
+      page.getByRole("heading", { name, exact: true }),
+    ).toBeVisible();
+  }
+  await expect(
+    page.getByRole("link", { name: "See all projects" }),
+  ).toHaveAttribute("href", "/#work");
+  await page.getByRole("link", { name: "Read case study" }).click();
+  await expect(page).toHaveURL(/projects\/mlops-deployment-lab$/);
 });

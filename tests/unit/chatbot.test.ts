@@ -111,6 +111,42 @@ const CASES: [string, string, RegExp[]][] = [
   ["What's your backend experience?", "Role Fit", [/REST APIs/]],
   ["Why should I hire you?", "Pitch", [/four years/]],
   ["How many years have you been engineering?", "Profile", [/four years/i]],
+  [
+    "How do you fit a Forward Deployed Engineer role?",
+    "Role Fit · Forward Deployed Engineering",
+    [
+      /nontechnical stakeholders/,
+      /Kubernetes manifest validation/,
+      /Chicago/,
+      /Houston/,
+    ],
+  ],
+  [
+    "Tell me about the HealthResearch OMOP Lab",
+    "Projects · HealthResearch OMOP Lab",
+    [/FastAPI/, /synthetic health records/, /five FHIR-style resource types/],
+  ],
+  [
+    "How does Document Review Lab use LangGraph and Chroma?",
+    "Projects · Document Review Lab",
+    [
+      /pauses for a human decision before resuming/,
+      /local Chroma vector search with BM25/,
+      /no LLM or cloud calls/,
+      /10 of 10 cases/,
+      /8 of 8 queries, compared with 6 of 8 for BM25/,
+    ],
+  ],
+  [
+    "What did you work on at TAIRC?",
+    "TAIRC · Experience",
+    [/June through November 2026/, /TypeScript REST APIs/],
+  ],
+  [
+    "Did you present work to stakeholders at LIVELY?",
+    "LIVELY",
+    [/nontechnical stakeholders/, /presented project work/, /FastAPI/],
+  ],
 ];
 
 describe("offline chat answers", () => {
@@ -125,6 +161,13 @@ describe("offline chat answers", () => {
   it("admits when it has nothing and points to email", () => {
     const r = retrieveAnswer("What is your favorite pizza topping in Rome?");
     expect(r.answer).toMatch(/baavanshreddy@gmail\.com|pizza|RuPizza/);
+  });
+
+  it("answers résumé requests with contact and GitHub details", () => {
+    const r = retrieveAnswer("Where can I download your résumé?");
+    expect(r.sources).toContain("Contact");
+    expect(r.answer).toContain("github.com/BaavanshReddy");
+    expect(r.answer).not.toMatch(/\/resume\.pdf|you can download/i);
   });
 });
 
@@ -197,13 +240,12 @@ describe("/api/chat route guardrails", () => {
   }
 
   it("passes a clean live reply through", async () => {
-    const { body, fetchMock } = await ask(
-      "I have about four years of internships and my current TAIRC role.",
-    );
+    const reply =
+      "I built TypeScript APIs at TAIRC from June to November 2026.";
+    const { body, fetchMock } = await ask(reply);
     expect(fetchMock).toHaveBeenCalledOnce();
     expect(body).toEqual({
-      reply:
-        "I have about four years of internships and my current TAIRC role.",
+      reply,
       mode: "live",
     });
   });

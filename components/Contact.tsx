@@ -70,13 +70,6 @@ export default function Contact() {
                 {l.label} ↗
               </a>
             ))}
-
-            <a
-              href={profile.resumeUrl}
-              className="rounded-sm border border-lime bg-lime/10 px-5 py-3 font-mono text-xs uppercase tracking-wider text-lime transition-all hover:bg-lime hover:text-ink hover:shadow-[0_0_20px_-4px_rgba(204,255,0,0.3)]"
-            >
-              Download résumé ↓
-            </a>
           </div>
         </Reveal>
       </div>

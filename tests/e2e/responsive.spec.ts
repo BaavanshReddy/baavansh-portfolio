@@ -3,6 +3,7 @@ import { expect, test } from "@playwright/test";
 const WIDTHS = [360, 390, 768, 1024, 1280, 1440];
 const PATHS = [
   "/",
+  "/forward-deployed",
   "/projects",
   "/projects/mlops-deployment-lab",
   "/projects/responsible-ai-evaluation",

@@ -80,6 +80,7 @@ page text makes a claim the guardrails forbid.
 app/
   layout.tsx               Root layout, fonts, metadata, Person JSON-LD
   page.tsx                 Assembles all home-page sections
+  forward-deployed/page.tsx Role-focused portfolio and links to project evidence
   projects/page.tsx        Case-study index
   projects/[slug]/page.tsx ML case studies (static, with TechArticle JSON-LD)
   api/chat/route.ts        Live chat engine, guardrail screening, fallback signal
@@ -92,7 +93,7 @@ lib/
   guardrails.ts            Forbidden-claim checks for chat replies
 public/case-studies/       Optimized WebP screenshots and plots (real captures)
 tests/unit/                Vitest: content rules, guardrails, chat answers, API route
-tests/e2e/                 Playwright: navigation, case studies, links, résumé, responsive, chat
+tests/e2e/                 Playwright: navigation, case studies, links, role page, responsive, chat
 ```
 
 ## Checks

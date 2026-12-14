@@ -27,7 +27,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "person",
       "tell",
     ],
-    text: "I'm Baavansh Reddy Gundlapalli, a backend and AI systems engineer with four years of engineering experience across REST APIs and IoT platforms, and now LLM and ML integration in backend services. My core stack is Python, Java, and C, and my work runs from authentication systems and data pipelines down to compilers, CPU simulators, and operating systems. I graduated from Rutgers University with a B.S. in Computer Science, Magna Cum Laude, 3.76 GPA, and I'm currently a Backend & AI Systems Engineer at TAIRC.",
+    text: "I'm Baavansh Reddy Gundlapalli, a backend and AI systems engineer and a Rutgers Computer Science graduate (Magna Cum Laude, 3.76 GPA). I built TypeScript APIs and PostgreSQL access controls at TAIRC from June through November 2026. My other work spans live API integration, IoT telemetry, retrieval and LLM evaluation projects, and systems projects in C and Python.",
   },
   {
     id: "experience-span",
@@ -50,7 +50,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "timeline",
       "history",
     ],
-    text: "I have four years of engineering experience, starting in August 2022. It runs continuously: a Java and Spring Boot business-systems internship at RNR (2022–2023), two years at KAVACH/VIANSEC Solutions on an IoT security platform (first as a software engineering intern, then as a backend and IoT engineering intern, 2023–2025), a software engineering externship with Little Red Riding Hood Inc. (2025), a full-stack externship at LIVELY (2026), and now backend and AI systems engineering at TAIRC. That's production work alongside my degree, not a gap-filled timeline.",
+    text: "My engineering experience spans about four years across internships, externships, and engineering roles since August 2022. I contributed to Java and Spring Boot business systems at RNR, spent two years on an IoT security platform at KAVACH, and completed Rutgers externships at Little Red Riding Hood Inc. and LIVELY. I then worked at TAIRC from June through November 2026 on TypeScript APIs, PostgreSQL access controls, and source intake.",
   },
   {
     id: "approach",
@@ -78,6 +78,23 @@ export const knowledgeChunks: KnowledgeChunk[] = [
 
   // ---- ROLE-FIT CHUNKS — the smart part ----
   {
+    id: "role-fit-forward-deployed",
+    title: "Why I'm a fit for forward deployed engineering",
+    source: "Role Fit · Forward Deployed Engineering",
+    keywords: [
+      "forward",
+      "deployed",
+      "fde",
+      "stakeholders",
+      "customer-facing",
+      "discovery",
+      "onsite",
+      "chicago",
+      "houston",
+    ],
+    text: "At LIVELY I spoke directly with nontechnical stakeholders, presented project work, and connected Next.js event search to a live FastAPI and Supabase backend. At TAIRC I built tested TypeScript APIs and PostgreSQL access controls. My personal HealthResearch OMOP Lab covers Python API integration, and LLM FactCheck shows how I evaluated retrieval and reviewed answer failures with my teammate. My local MLOps lab adds model serving, monitoring, and Kubernetes manifest validation against an API server. I'm available onsite in Chicago, IL or Houston, TX for this role. See baavansh-portfolio.vercel.app/forward-deployed for the project links.",
+  },
+  {
     id: "role-fit-backend",
     title: "Why I'm a fit for backend roles",
     source: "Role Fit",
@@ -98,7 +115,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "sql",
       "schema",
     ],
-    text: "For backend roles: I build and maintain Python backend services and REST APIs at TAIRC today, designing relational schemas and data-access layers and converting research prototypes into deployable, tested endpoints. Before that I engineered secure role-based authentication, credential management, session tracking, and real-time geolocation on AWS-deployed services at Little Red Riding Hood Inc.; REST API routes plus a Supabase/PostgreSQL backend for the LIVEY event platform; and a Java/Spring Boot work-order application on MySQL at RNR. I've worked with PostgreSQL, MySQL, SQLite, Supabase, Express, FastAPI, and Docker. My systems background (compilers, OS, computer architecture) means I reason about performance and memory, not just the API surface.",
+    text: "At TAIRC I built versioned TypeScript REST APIs and PostgreSQL access controls. At LIVELY I connected Next.js event search to the team's live FastAPI and Supabase backend. I also worked on authentication and driver tracking at Little Red Riding Hood Inc. and a Java and Spring Boot work-order application at RNR. My HealthResearch OMOP Lab is a personal project that connects a FastAPI service to PostgreSQL and loads and serves synthetic health records.",
   },
   {
     id: "role-fit-aiml",
@@ -123,7 +140,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "llm",
       "genai",
     ],
-    text: "For AI/ML roles: at TAIRC I integrate LLM and machine-learning components into backend services: model invocation, prompt orchestration, retrieval, and output evaluation. On my own I built and published AgentMemry, an open-source Python library on PyPI for persistent agent memory (local embeddings, cosine similarity, MMR). As personal projects I built an MLOps deployment lab (Feast, MLflow registry with promotion and rollback, FastAPI micro-batching, Prometheus and Evidently monitoring), a Responsible AI evaluation system (SHAP, Fairlearn), and a neural network training benchmark in NumPy, PyTorch, and TensorFlow/Keras. I also co-authored LLM FactCheck, a study of direct prompting vs BM25 vs RAG. To be precise: the ML platform work is project experience measured locally on CPU, not production ML at an employer.",
+    text: "My applied AI work includes an open-source Python memory library for agents, an assistant grounded in this portfolio's knowledge base, and LLM FactCheck, a co-authored evaluation of direct prompting, BM25, and RAG. I also built and measured a local MLOps deployment lab, responsible AI evaluation, and neural-network training benchmark. Those projects cover model serving and monitoring, retrieval, and evaluation.",
   },
   {
     id: "role-fit-python",
@@ -141,7 +158,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "fastapi",
       "pandas",
     ],
-    text: "For Python roles: Python is my primary language and runs through almost everything I've built. My backend services and REST APIs at TAIRC are Python. AgentMemry is a pure Python library (~500 lines, 15 pytest tests, published on PyPI). My TinyL compiler is Python. My neural network is Python + NumPy. My campus event scraper is Python + BeautifulSoup + SQLite. I use FastAPI for backend services and pytest for verification. I think in Python; it's where I'm fastest.",
+    text: "I use Python for backend APIs, libraries, data processing, and testing. I built a Dockerized FastAPI and PostgreSQL service for synthetic health records, published AgentMemry on PyPI with a 15-test pytest suite, implemented the TinyL compiler, and built a university event scraper and a neural-network benchmark.",
   },
   {
     id: "role-fit-iot",
@@ -229,6 +246,23 @@ export const knowledgeChunks: KnowledgeChunk[] = [
 
   // ---- Projects ----
   {
+    id: "document-review-lab",
+    title: "Document Review Lab",
+    source: "Projects · Document Review Lab",
+    keywords: [
+      "invoice",
+      "invoices",
+      "langgraph",
+      "chroma",
+      "checkpoint",
+      "checkpoints",
+      "approval",
+      "hybrid",
+      "rrf",
+    ],
+    text: "Document Review Lab is an AI-assisted personal portfolio demo built with FastAPI. A checkpointed LangGraph workflow reviews synthetic invoices, links findings to source rules, and pauses for a human decision before resuming. It combines local Chroma vector search with BM25 using reciprocal rank fusion, with deterministic hash embeddings and no LLM or cloud calls. In the local evaluation, routing and policy rules matched expected outcomes for 10 of 10 cases. Hybrid retrieval ranked the right policy first for 8 of 8 queries, compared with 6 of 8 for BM25, using five policies and eight hand-written queries, three with typos. Source: github.com/BaavanshReddy/document-review-lab.",
+  },
+  {
     id: "agentmemry",
     title: "AgentMemry: open-source memory for AI agents, on PyPI",
     source: "Projects · AgentMemry",
@@ -254,6 +288,23 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "project",
     ],
     text: "AgentMemry is my flagship project: a ~500-line open-source Python library, published on PyPI, that gives AI agents persistent memory without a cloud database or any API keys. It stores memories in a single SQLite file, embeds them locally with sentence-transformers, and retrieves them by cosine similarity. It also has an MMR diversity mode and per-agent namespacing so multiple agents can share one database safely. The public API is covered by 15 pytest tests. Install it with `pip install agentmemry`; source at github.com/BaavanshReddy/agentmemry, package at pypi.org/project/agentmemry.",
+  },
+  {
+    id: "healthresearch-omop-lab",
+    title: "HealthResearch OMOP Lab",
+    source: "Projects · HealthResearch OMOP Lab",
+    keywords: [
+      "healthresearch",
+      "healthcare",
+      "omop",
+      "fhir",
+      "clinical",
+      "patient",
+      "synthetic",
+      "records",
+      "tf-idf",
+    ],
+    text: "I built HealthResearch OMOP Lab as a personal Python, FastAPI, and PostgreSQL data integration project. It loads synthetic health records, exposes five FHIR-style resource types, and searches notes using BM25 and TF-IDF reranking. Docker Compose runs the stack and GitHub Actions runs the pytest suite. Source: github.com/BaavanshReddy/healthresearch-omop-lab.",
   },
   {
     id: "tinyl",
@@ -357,7 +408,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
   // ---- Experience ----
   {
     id: "tairc",
-    title: "TAIRC: current role",
+    title: "TAIRC: backend and AI systems engineering",
     source: "TAIRC · Experience",
     keywords: [
       "tairc",
@@ -375,7 +426,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "experience",
       "where",
     ],
-    text: "I'm currently a Backend & AI Systems Engineer at TAIRC (The AI Research Center), since June 2026. I build and maintain Python backend services and REST APIs, designing relational schemas and data-access layers that support AI-enabled research and production applications. I integrate LLM and machine-learning components into those services (model invocation, prompt orchestration, retrieval, and output evaluation) and convert research prototypes into deployable, tested endpoints, owning features from requirements analysis through API design, implementation, testing, and deployment.",
+    text: "I worked at TAIRC (The AI Research Center) as a Backend and AI Systems Engineer from June through November 2026. I built versioned TypeScript REST APIs for organizations and projects, generated a Next.js client from OpenAPI, and implemented idempotent PostgreSQL writes. I enforced tenant isolation with row-level security, verified access rules with 113 Vitest tests, and tested a source intake service that tracks provenance and treats embedded instructions as data.",
   },
   {
     id: "kavach",
@@ -429,9 +480,13 @@ export const knowledgeChunks: KnowledgeChunk[] = [
   {
     id: "lively",
     title: "LIVELY: full-stack event platform",
-    source: "Experience",
+    source: "LIVELY · Experience",
     keywords: [
       "livey",
+      "stakeholder",
+      "stakeholders",
+      "presented",
+      "presentations",
       "lively",
       "jillcyn",
       "event",
@@ -445,7 +500,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "externship",
       "mbs",
     ],
-    text: "As a full-stack engineering extern at LIVELY (Jillcyn Enterprises, LLC) through the Rutgers MBS Externship Exchange from Jan to May 2026, I co-built LIVEY, a full-stack event-discovery platform. I developed React search and filtering components, engineered REST API routes across the front and back end, and integrated Supabase (PostgreSQL) for real-time data storage, user authentication, and event management.",
+    text: "I was a full-stack engineering extern at LIVELY (Jillcyn Enterprises, LLC) through the Rutgers MBS Externship Exchange from January through May 2026. On a five-person team, I spoke directly with nontechnical stakeholders, presented project work, and connected Next.js search and filters to the team's live FastAPI and Supabase backend for the LIVEY event platform.",
   },
   {
     id: "rideshare",
@@ -510,7 +565,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "stack",
       "tech",
     ],
-    text: "My backend stack is Python (FastAPI), Java (Spring Boot), Node.js and Express, on PostgreSQL, MySQL, SQLite, and Supabase, deployed with Docker, AWS, and Vercel. I've built REST APIs and relational schemas at TAIRC, secure role-based auth and real-time geolocation at Little Red Riding Hood Inc., REST routes and a Supabase backend for LIVEY, and a Spring Boot work-order system on MySQL at RNR. I verify with pytest and JUnit and work in Agile teams.",
+    text: "My backend work includes TypeScript and OpenAPI at TAIRC, a Next.js integration with FastAPI and Supabase at LIVELY, and a Spring Boot work-order system on MySQL at RNR. I use PostgreSQL, MySQL, SQLite, and Supabase, and I've worked with Docker, AWS services, and Vercel deployments. I use Python and FastAPI in personal projects such as HealthResearch OMOP Lab.",
   },
   {
     id: "ai-skills",
@@ -531,7 +586,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "search",
       "sentence-transformers",
     ],
-    text: "My AI work centers on retrieval, memory, evaluation, and ML systems: LLM integration, retrieval pipelines, embeddings and hand-rolled cosine-similarity search (no vector database), prompt engineering, and LLM evaluation, plus model training and serving with PyTorch, TensorFlow/Keras, scikit-learn, ONNX Runtime, MLflow, Feast, SHAP, Fairlearn, and Evidently. At TAIRC I integrate LLM components into backend services. On my own time I built and published AgentMemry, wrote this site's knowledge-base assistant, and co-authored a study evaluating LLM factual question answering. Separately, as personal projects, I built three ML systems: an MLOps lab, a Responsible AI evaluation, and a training benchmark.",
+    text: "My AI work centers on retrieval, memory, evaluation, and ML systems. I built AgentMemry using local embeddings and cosine-similarity search in SQLite, built this portfolio's assistant with a Claude API and keyword fallback, and co-authored LLM FactCheck. In personal ML projects I've trained and served models using PyTorch, TensorFlow/Keras, scikit-learn, ONNX Runtime, MLflow, and Feast, and evaluated them with SHAP, Fairlearn, and Evidently.",
   },
   {
     id: "python-skills",
@@ -546,7 +601,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "proficient",
       "fluent",
     ],
-    text: "Python is my primary language. It's what I reach for first and where I'm most productive. I've used it for: production backend services and REST APIs (TAIRC), an open-source library with a pytest suite (AgentMemry, on PyPI), compilers (TinyL), neural networks (NumPy + PyTorch), web scraping and data pipelines (BeautifulSoup + SQLite), backend APIs (FastAPI), and research (LLM FactCheck).",
+    text: "Python is my primary language. I've used it for FastAPI services in HealthResearch OMOP Lab and the MLOps Deployment Lab, the open-source AgentMemry library and its pytest suite, the TinyL compiler, a NumPy neural network, and a BeautifulSoup and SQLite scraper.",
   },
 
   // ---- ML systems (personal projects; see lib/caseStudies.ts) ----
@@ -571,7 +626,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "production",
       "built",
     ],
-    text: "My ML systems work is three personal projects, each built and measured locally on one CPU machine: an MLOps Deployment Lab (data contracts, a Feast feature store, scikit-learn and PyTorch models in an MLflow registry with a promotion policy and rollback, FastAPI serving with micro-batching, Prometheus and Evidently monitoring), a Responsible AI Evaluation System (SHAP, Fairlearn subgroup diagnostics, model cards, release evidence), and a Neural Network Training Benchmark (NumPy, PyTorch, and Keras parity, DDP, ONNX Runtime). Professionally, I integrate LLM and ML components into backend services at TAIRC. Case studies with every measured number are at /projects on this site.",
+    text: "My ML systems work is three personal projects, each built and measured locally on one CPU machine: an MLOps Deployment Lab (data contracts, a Feast feature store, scikit-learn and PyTorch models in an MLflow registry with a promotion policy and rollback, FastAPI serving with micro-batching, Prometheus and Evidently monitoring), a Responsible AI Evaluation System (SHAP, Fairlearn subgroup diagnostics, model cards, release evidence), and a Neural Network Training Benchmark (NumPy, PyTorch, and Keras parity, DDP, ONNX Runtime). Case studies with the measured results are at /projects on this site.",
   },
   {
     id: "project-vs-production",
@@ -595,7 +650,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "difference",
       "tairc",
     ],
-    text: "I keep a clear line here. My professional experience is about four years of internships, externships, and my current TAIRC role, mostly backend, IoT, and LLM/ML integration work; it is not five or more years, and I have not spent two or more years shipping production ML models. My MLOps lab, Responsible AI evaluation, and training benchmark are personal projects: built, tested, and measured locally, never deployed to production, never serving real users, and not done for TAIRC or any other employer. I describe them as project experience.",
+    text: "My professional experience is about four years across internships, externships, and engineering roles, mainly in backend and IoT. It is not five or more years, and I have not spent two or more years shipping production ML models. My MLOps lab, Responsible AI evaluation, and training benchmark are personal projects: built, tested, and measured locally, never deployed to production, never serving real users, and not done for TAIRC or any other employer.",
   },
   {
     id: "mlops-lab-architecture",
@@ -1006,7 +1061,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "pick",
       "choose",
     ],
-    text: "Hire me if you want an engineer with four years of range already behind him. I've built production REST APIs and data pipelines, integrated LLM and ML components into backend services, spent two years on an IoT platform wiring device telemetry and AI detections into alert workflows, built business systems in Java and Spring Boot, and published an open-source memory library for AI agents on PyPI. On my own time I've built ML systems end to end and measured them honestly: a feature store, model registry, micro-batched serving, drift monitoring, and a Responsible AI evaluation. Underneath that I have rare systems depth (a compiler, a RISC-V CPU, and a Unix filesystem written from scratch), so I debug across the stack rather than at one layer. I test what I build and I take problems end to end.",
+    text: "I bring about four years of experience across internships, externships, and engineering roles. I built and tested TypeScript APIs and tenant access controls at TAIRC, presented work to nontechnical stakeholders at LIVELY, and connected device telemetry to incident workflows at KAVACH. I also published an open-source Python library for agent memory and co-authored a study on BM25 and RAG. My systems projects include a compiler, a RISC-V CPU simulator, and a Unix-style filesystem.",
   },
   {
     id: "looking-for",
@@ -1030,7 +1085,7 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "relocate",
       "sponsorship",
     ],
-    text: "I'm open to backend engineering, AI/ML engineering, Python development, IoT and connected-systems engineering, and IT/infrastructure roles. I'm most excited by teams shipping real products to real users. My experience maps across all of those families: production backend and REST APIs, LLM and retrieval pipelines, two years of IoT platform work, low-level C systems, and cloud deployments, so I'm not locked into one narrow lane. I'm based in New Brunswick, NJ.",
+    text: "I'm open to forward deployed engineering, backend engineering, applied AI and ML, Python development, IoT and connected systems, and IT and infrastructure roles. I'm based in New Brunswick, NJ and available onsite in Chicago, IL or Houston, TX for the Forward Deployed Engineer role.",
   },
 
   // ---- Contact ----
@@ -1047,13 +1102,14 @@ export const knowledgeChunks: KnowledgeChunk[] = [
       "github",
       "resume",
       "résumé",
+      "download",
       "cv",
       "touch",
       "message",
       "available",
       "phone",
     ],
-    text: "The fastest way to reach me is email: baavanshreddy@gmail.com. My GitHub (github.com/BaavanshReddy) and LinkedIn are linked in the navigation and the contact section of this site, and you can download my résumé there too.",
+    text: "The fastest way to reach me is email: baavanshreddy@gmail.com. My GitHub (github.com/BaavanshReddy) and LinkedIn are linked in the navigation and the contact section of this site.",
   },
 
   // ---- Education ----
